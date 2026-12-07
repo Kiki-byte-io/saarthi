@@ -1,0 +1,6 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Sample scan output from deliberately vulnerable apps"
+paths = ['''^reports/''', '''^scans/''']
